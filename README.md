@@ -1,4 +1,4 @@
-# jacob-b-t.github.io
+# Jacob Bishop-Townsend
 Hi, I’m Jacob 👋  
 Full Stack Developer with experience building production Angular and AWS services.
 
